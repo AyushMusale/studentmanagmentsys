@@ -21,7 +21,7 @@ npm i
 2. Start dev server
 
 ```bash
-npm run dev
+npm start
 ```
 
 ## Endpoints
